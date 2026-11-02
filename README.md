@@ -1,8 +1,6 @@
-# Smart Helmet System
+# KAVRON
 
-![Smart Helmet Banner](
-
-A comprehensive ESP32-based smart helmet system that detects alcohol consumption, tracks GPS location, and sends SMS alerts to emergency contacts.
+**Smart Helmet System** — A comprehensive ESP32-based smart helmet system that detects alcohol consumption, tracks GPS location, and sends SMS alerts to emergency contacts.
 
 ## Features
 
