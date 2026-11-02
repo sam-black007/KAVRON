@@ -99,6 +99,42 @@ Lng: xx.xxxxxx
 [Google Maps Link]
 ```
 
+## Future Enhancements
+
+Planned features for upcoming versions:
+
+**Safety & Detection**
+- Crash/impact detection (MPU6050 accelerometer) with automatic SOS SMS
+- Fall detection and emergency alerting
+- Helmet-on detection (strap sensor) as a vehicle start interlock
+- Drowsiness detection (eye-blink sensor)
+- Overspeed alerts using GPS speed
+- Geofencing (alert when leaving a safe zone)
+
+**Connectivity & Monitoring**
+- Companion mobile app (ESP32 Wi-Fi/BLE live dashboard)
+- Cloud telemetry and ride history (Firebase/ThingSpeak)
+- Periodic location sharing while riding
+- Multi-contact alerts (family, police, hospital)
+- Emergency auto-call via SIM800L (not just SMS)
+- OTA firmware updates over Wi-Fi
+
+**Hardware & UX**
+- OLED/LCD status display on the helmet
+- Physical SOS button for manual emergency trigger
+- SD card ride-data logging
+- Battery monitoring with low-battery alerts (solar charging support)
+- Turn signal / brake light integration
+- ESP32-CAM capture on crash for evidence
+- Voice prompts instead of beeps
+- RFID/NFC rider authorization
+
+**Software & Reliability**
+- Non-blocking timing (replace `delay()` so GPS keeps updating)
+- Configurable thresholds stored in NVS, editable via app
+- Watchdog timer for auto-reboot on hang
+- Simulation/test mode for alerts without hardware
+
 ## License
 
 MIT License
