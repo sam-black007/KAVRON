@@ -42,7 +42,6 @@
 ![System architecture](docs/assets/architecture.png)
 *System architecture — generated from the verified pin map in `smart_helmet.ino` (MQ-3 on GPIO 34, NEO-6M on UART2 GPIO 16/17, SIM800L on Serial1 GPIO 12/13, relays on GPIO 32/33). Diagram, not a screenshot.*
 
-![Spec chart](docs/assets/spec-chart.png)
 *At-a-glance counts from the sketch and this README: 8 GPIO assignments, 6 hardware components, 2 relays, 2 LEDs, 1 firmware sketch.*
 
 ## Hardware Image
