@@ -2,6 +2,23 @@
 
 **Smart Helmet System** — A comprehensive ESP32-based smart helmet system that detects alcohol consumption, tracks GPS location, and sends SMS alerts to emergency contacts.
 
+**At a glance:** ESP32 · MQ-3 alcohol sensor (GPIO 34, threshold 500) · NEO-6M GPS · SIM800L SMS · 2-channel relay (ignition + fuel) · buzzer + status LEDs
+
+## Contents
+
+- [Features](#features)
+- [Hardware Components](#hardware-components)
+- [Hardware Image](#hardware-image)
+- [Complete Final Pin Reference](#complete-final-pin-reference)
+- [Buzzer Behaviour](#buzzer-behaviour)
+- [Complete System Behaviour](#complete-system-behaviour)
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [How It Works](#how-it-works)
+- [SMS Messages](#sms-messages)
+- [Future Enhancements](#future-enhancements)
+- [License](#license)
+
 ## Features
 
 - **Alcohol Detection** - MQ-3 sensor detects driver alcohol levels
@@ -21,6 +38,12 @@
 | GSM Module | SIM800L | SMS communication |
 | Relay Module | 2-Channel | Vehicle ignition & fuel pump control |
 | Buzzer | Active/Passive | Audio alert warnings |
+
+![System architecture](docs/assets/architecture.png)
+*System architecture — generated from the verified pin map in `smart_helmet.ino` (MQ-3 on GPIO 34, NEO-6M on UART2 GPIO 16/17, SIM800L on Serial1 GPIO 12/13, relays on GPIO 32/33). Diagram, not a screenshot.*
+
+![Spec chart](docs/assets/spec-chart.png)
+*At-a-glance counts from the sketch and this README: 8 GPIO assignments, 6 hardware components, 2 relays, 2 LEDs, 1 firmware sketch.*
 
 ## Hardware Image
 
@@ -69,7 +92,7 @@
 
 Edit these variables in the code:
 ```cpp
-String phoneNumber = "+916381618970";  // Emergency contact
+String phoneNumber = "+91XXXXXXXXXX";  // Emergency contact — put your real number here locally, never commit it
 #define ALCOHOL_THRESHOLD 500;         // Sensitivity adjustment
 ```
 
